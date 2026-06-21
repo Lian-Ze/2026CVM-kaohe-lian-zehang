@@ -1,0 +1,23 @@
+stress-ng: info:  [8318] setting to a 30 secs run per stressor
+stress-ng: info:  [8318] dispatching hogs: 1 vm
+stress-ng: info:  [8319] vm: using 512MB per stressor instance (total 512MB of 273.61MB available memory)
+stress-ng: info:  [8318] skipped: 0
+stress-ng: info:  [8318] passed: 1: vm (1)
+stress-ng: info:  [8318] failed: 0
+stress-ng: info:  [8318] metrics untrustworthy: 0
+stress-ng: info:  [8318] successful run completed in 30.15 secs
+
+ Performance counter stats for 'stress-ng --vm 1 --vm-bytes 512M --vm-method rand-set -t 30s':
+
+         29,683.38 msec cpu-clock                                                             
+         29,685.20 msec task-clock                                                            
+             3,766      context-switches                                                      
+                10      cpu-migrations                                                        
+         5,656,191      page-faults                                                           
+
+      30.153662624 seconds time elapsed
+
+      15.078835000 seconds user
+      14.599503000 seconds sys
+
+

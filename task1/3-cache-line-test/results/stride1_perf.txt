@@ -1,0 +1,24 @@
+Stride(bytes), Time_per_access(ns)
+1, 1.376800
+2, 1.405900
+4, 1.376425
+8, 1.500386
+16, 1.972030
+32, 3.016301
+64, 5.244975
+128, 8.215648
+256, 7.361929
+
+ Performance counter stats for './cache_line_test 1':
+
+                 0      cpu_atom/L1-dcache-load-misses/                                       
+                 0      cpu_core/L1-dcache-load-misses/                                       
+   <not supported>      cpu_atom/LLC-load-misses/                                             
+   <not supported>      cpu_core/LLC-load-misses/                                             
+
+      10.107419035 seconds time elapsed
+
+      10.014134000 seconds user
+       0.019950000 seconds sys
+
+

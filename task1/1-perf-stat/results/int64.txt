@@ -1,0 +1,23 @@
+stress-ng: info:  [7496] setting to a 30 secs run per stressor
+stress-ng: info:  [7496] dispatching hogs: 1 cpu
+stress-ng: info:  [7496] note: system has only 3831 MB of free memory and swap, recommend using --oom-avoid
+stress-ng: info:  [7496] skipped: 0
+stress-ng: info:  [7496] passed: 1: cpu (1)
+stress-ng: info:  [7496] failed: 0
+stress-ng: info:  [7496] metrics untrustworthy: 0
+stress-ng: info:  [7496] successful run completed in 30.00 secs
+
+ Performance counter stats for 'stress-ng --cpu 1 --cpu-method int64 -t 30s':
+
+         29,903.01 msec cpu-clock                                                             
+         29,903.56 msec task-clock                                                            
+               987      context-switches                                                      
+                 0      cpu-migrations                                                        
+               782      page-faults                                                           
+
+      30.010390517 seconds time elapsed
+
+      29.858970000 seconds user
+       0.045248000 seconds sys
+
+

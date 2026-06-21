@@ -1,0 +1,23 @@
+stress-ng: info:  [8049] setting to a 30 secs run per stressor
+stress-ng: info:  [8049] dispatching hogs: 1 cpu
+stress-ng: info:  [8049] note: system has only 3841 MB of free memory and swap, recommend using --oom-avoid
+stress-ng: info:  [8049] skipped: 0
+stress-ng: info:  [8049] passed: 1: cpu (1)
+stress-ng: info:  [8049] failed: 0
+stress-ng: info:  [8049] metrics untrustworthy: 0
+stress-ng: info:  [8049] successful run completed in 30.00 secs
+
+ Performance counter stats for 'stress-ng --cpu 1 --cpu-method matrixprod -t 30s':
+
+         29,795.42 msec cpu-clock                                                             
+         29,796.47 msec task-clock                                                            
+             2,310      context-switches                                                      
+                 5      cpu-migrations                                                        
+               970      page-faults                                                           
+
+      30.009802550 seconds time elapsed
+
+      29.766080000 seconds user
+       0.026794000 seconds sys
+
+

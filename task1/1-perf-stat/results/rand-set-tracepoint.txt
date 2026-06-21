@@ -1,0 +1,22 @@
+stress-ng: info:  [4623] setting to a 30 secs run per stressor
+stress-ng: info:  [4623] dispatching hogs: 1 vm
+stress-ng: info:  [4624] vm: using 512MB per stressor instance (total 512MB of 545.43MB available memory)
+stress-ng: info:  [4623] skipped: 0
+stress-ng: info:  [4623] passed: 1: vm (1)
+stress-ng: info:  [4623] failed: 0
+stress-ng: info:  [4623] metrics untrustworthy: 0
+stress-ng: info:  [4623] successful run completed in 30.10 secs
+
+ Performance counter stats for 'stress-ng --vm 1 --vm-bytes 512M --vm-method rand-set -t 30s':
+
+               187      syscalls:sys_enter_mmap                                               
+                 3      syscalls:sys_enter_brk                                                
+               725      sched:sched_switch                                                    
+         7,209,724      kmem:kmalloc                                                          
+
+      30.158713966 seconds time elapsed
+
+      16.062394000 seconds user
+      14.017170000 seconds sys
+
+

@@ -1,0 +1,22 @@
+stress-ng: info:  [8352] setting to a 30 secs run per stressor
+stress-ng: info:  [8352] dispatching hogs: 1 cpu
+stress-ng: info:  [8352] skipped: 0
+stress-ng: info:  [8352] passed: 1: cpu (1)
+stress-ng: info:  [8352] failed: 0
+stress-ng: info:  [8352] metrics untrustworthy: 0
+stress-ng: info:  [8352] successful run completed in 30.00 secs
+
+ Performance counter stats for 'stress-ng --cpu 1 --cpu-method queens -t 30s':
+
+         29,256.41 msec cpu-clock                                                             
+         29,259.48 msec task-clock                                                            
+             7,976      context-switches                                                      
+                 9      cpu-migrations                                                        
+               783      page-faults                                                           
+
+      30.010401751 seconds time elapsed
+
+      29.195933000 seconds user
+       0.064161000 seconds sys
+
+

@@ -1,0 +1,23 @@
+stress-ng: info:  [8286] setting to a 30 secs run per stressor
+stress-ng: info:  [8286] dispatching hogs: 1 vm
+stress-ng: info:  [8287] vm: using 1GB per stressor instance (total 1GB of 267.49MB available memory)
+stress-ng: info:  [8286] skipped: 0
+stress-ng: info:  [8286] passed: 1: vm (1)
+stress-ng: info:  [8286] failed: 0
+stress-ng: info:  [8286] metrics untrustworthy: 0
+stress-ng: info:  [8286] successful run completed in 30.26 secs
+
+ Performance counter stats for 'stress-ng --vm 1 --vm-bytes 1G --vm-method read64 --vm-keep -t 30s':
+
+         30,010.99 msec cpu-clock                                                             
+         30,012.09 msec task-clock                                                            
+             2,231      context-switches                                                      
+                 5      cpu-migrations                                                        
+             1,348      page-faults                                                           
+
+      30.269590715 seconds time elapsed
+
+      29.807197000 seconds user
+       0.198981000 seconds sys
+
+
